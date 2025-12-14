@@ -1,0 +1,175 @@
+🎯 Objectif du projet
+
+Créer une application web frontend permettant aux utilisateurs de modéliser, résoudre et visualiser des problèmes d’ordonnancement de projet selon les méthodes MPM (Métra) et PERT.
+
+🧩 Fonctionnalités principales
+
+1. Saisie des données
+
+Interface de saisie sous forme de tableau dynamique.
+
+Champs requis :
+
+Nom de la tâche
+
+Durée (en jours)
+
+Liste des tâches antérieures (sélection multiple)
+
+Validation automatique :
+
+Détection de cycles
+
+Tâches orphelines
+
+Durées non numériques
+
+2. Calcul MPM
+
+Calcul des dates au plus tôt (ES) et au plus tard (LS)
+
+Calcul des marges totales (MT)
+
+Détection du chemin critique
+
+Affichage des résultats dans un tableau récapitulatif
+
+3. Calcul PERT
+
+Construction du graphe événements-arcs
+
+Calcul des dates au plus tôt et au plus tard des événements
+
+Détection du chemin critique
+
+Gestion des arcs fictifs si nécessaire
+
+4. Visualisation graphique
+
+Génération automatique de deux graphes :
+
+Graphe MPM :
+
+Tâches représentées par des cercles ou rectangles
+
+Affichage ES/LS/durée
+
+Flèches pour les dépendances
+
+Chemin critique en rouge ou gras
+
+Graphe PERT :
+
+Événements = cercles numérotés
+
+Tâches = arcs avec durée
+
+Arcs fictifs représentés en pointillés
+
+Zoom, déplacement, et export SVG/PNG
+
+5. Export et impression
+
+Export des résultats en PDF
+
+Impression du graphe et du tableau récapitulatif
+
+🛠️ Technologies proposées
+
+Composant
+
+Technologie
+
+UI
+
+React.js + Tailwind CSS
+
+Graphes
+
+D3.js ou vis.js
+
+Calculs
+
+JavaScript pur ou algorithmes personnalisés
+
+Visualisation
+
+SVG ou Canvas
+
+Stockage temporaire
+
+Local state ou IndexedDB
+
+📐 Format de visualisation attendu
+
+MPM
+
+Chaque tâche dans une case avec :
+
+ES en haut à gauche
+
+LS en haut à droite
+
+Durée en bas
+
+Flèches entre tâches
+
+Chemin critique surligné
+
+PERT
+
+Événements = cercles numérotés
+
+Tâches = arcs avec durée
+
+Arcs fictifs si nécessaire
+
+Chemin critique surligné
+
+📆 Étapes de développement
+
+Maquette UI (tableau de saisie + boutons de calcul)
+
+Implémentation des algorithmes MPM et PERT
+
+Génération des graphes dynamiques
+
+Tests avec exemples académiques
+
+Ajout des fonctions d’export et impression
+
+Déploiement sur plateforme web
+
+✅ Livrables attendus
+
+Application web fonctionnelle
+
+Documentation technique
+
+Manuel utilisateur
+
+Jeux de tests avec exemples de TD
+
+🔐 Sécurité et accessibilité
+
+Interface responsive
+
+Aucune donnée personnelle stockée
+
+Compatible avec navigateurs modernes
+
+📣 Public cible
+
+Étudiants en ingénierie
+
+Enseignants en gestion de projet
+
+Professionnels en planification industrielle
+
+🧠 Bonus envisagés
+
+Ajout de contraintes temporelles (délais minimum/maximum)
+
+Mode collaboratif (partage de projet)
+
+Simulation de retards et impacts sur le chemin critique
